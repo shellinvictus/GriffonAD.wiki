@@ -1,6 +1,4 @@
-Welcome to the GriffonAD wiki!
-
-# Lab write-ups
+# Lab write-ups (Work in progress...)
 
 ## Initialization
 
