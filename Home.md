@@ -90,7 +90,7 @@ We will exploit this path:
 - add `AGENT` in the group `MAINTENERS`
 - change the password of `SVC$` (more scenarios in config.ml)
 - perform an RBCD on `PROD$`. It's not necessary to add a computer here because we already have a user with a SPN, it's less intrusive.
-- constrained delegation without propagate transition from `PROD$`
+- constrained delegation without propagate transition from `PROD$` (you may not be able to execute this line if your DC >= 2022 [TODO])
 - unconstrained delegation from `DATABASE$`
 - dcsync
 
