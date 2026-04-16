@@ -1,3 +1,5 @@
+Griffon supports many scenarios, take a look into [config.ml](griffonad/config.ml) !
+
 <img width="4184" alt="user" src="https://github.com/user-attachments/assets/9ec1bab5-c647-497c-a2c8-9fc93d395fe1" />
 <img width="7537" alt="computer" src="https://github.com/user-attachments/assets/beab8233-0302-48bb-aad7-d287c32807fd" />
 <img width="3398" alt="gpo" src="https://github.com/user-attachments/assets/82a7191a-3349-450e-bb9b-3db2335ed106" />
