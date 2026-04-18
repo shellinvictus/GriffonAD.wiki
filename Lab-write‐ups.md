@@ -37,7 +37,7 @@ If we list OUs, we can see that the GPO is applied on the OU `SERVERS`. There 3 
 
 <img width="607" alt="ou" src="https://github.com/user-attachments/assets/cba85a12-5d27-4690-a1bd-584147a2122c" />
 
-Now re-list users. `PREPROD$` has a contrained delegation with protocol transition (flag `T`) to `DATABASE$` and can also read the password of the service user `SVC$`. It means that with `PREPROD$` we have two possible scenarios. `PROD$` is practically the same as `PREPROD$`. The difference is that `PROD$` doesn't have the flag `T` so this is a constrained delegation without protocol transition (this delegation is bit more complicated to exploit). Finally, `DATABASE$` has only an unconstrained delegation. The keyword `many` is set by Griffon to tell that the user can impersonate everyone.
+Now re-list users. `PREPROD$` has a contrained delegation with protocol transition (flag `T`) to `DATABASE$` and can also read the password of the service user `SVC$`. It means that with `PREPROD$` we have two possible scenarios. `PROD$` is practically the same as `PREPROD$`. The difference is that `PROD$` doesn't have the flag `T` so this is a constrained delegation without protocol transition (this delegation is a bit more complicated to exploit). Finally, `DATABASE$` has only an unconstrained delegation. The keyword `many` is set by Griffon to tell that the user can impersonate everyone.
 
     griffon *.json
 
@@ -72,7 +72,7 @@ We will exploit this path:
 <img width="985" alt="path_blank" src="https://github.com/user-attachments/assets/c77de883-fa74-4d28-9708-05d3dd4b163b" />
 
 - we need to check if `PREPROD_USER` has its password empty
-- perform an RBCD on `PREPROD$` by adding a new computer. Other scenarios are possibles, take a look into config.ml: you can comment the line you don't want.
+- perform an RBCD on `PREPROD$` by adding a new computer
 - constrained delegation with protocol transition from `PREPROD$`
 - unconstrained delegation from `DATABASE$`
 - dcsync
@@ -88,7 +88,7 @@ We will exploit this path:
 
 - kerberoast `AGENT` and crack the TGS to retrieve its password
 - add `AGENT` in the group `MAINTENERS`
-- change the password of `SVC$` (more scenarios in config.ml)
+- change the password of `SVC$`
 - perform an RBCD on `PROD$`. It's not necessary to add a computer here because we already have a user with a SPN, it's less intrusive.
 - constrained delegation without propagate transition from `PROD$` (you may not be able to execute this line if your DC >= 2022 [TODO])
 - unconstrained delegation from `DATABASE$`
