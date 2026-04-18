@@ -166,7 +166,7 @@ xmltask.py
 
 Generate an xml for a schedule task (mimic a real xml with exact spaces and indentations).
 
-```
+```bash
 # Create an immediate task
 ./tools/xmltask.py \
     --taskname "My super task" \
