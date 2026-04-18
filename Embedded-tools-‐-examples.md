@@ -170,11 +170,11 @@ Generate an xml for a schedule task (mimic a real xml with exact spaces and inde
 # Create an immediate task
 ./tools/xmltask.py \
     --taskname "My super task" \
-    --author CORP.LOCAL\\Administrator \
+    --author 'CORP.LOCAL\Administrator' \
     --run-as-system \
     --logontype S4U \
     --runlevel h \
-    --cmd calc.exe \
+    --cmd 'C:\Windows\System32\cmd.exe' \    # full path required
     --version 1.1 \
     --start-at immediate
 
