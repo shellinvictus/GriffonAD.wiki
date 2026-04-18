@@ -8,3 +8,9 @@ Bloodhound alternative - simple ingestor
 * [Mind map](/shellinvictus/GriffonAD/wiki/GriffonAD-mind-map)
 * [Embedded tools - examples](/shellinvictus/GriffonAD/wiki/Embedded-tools-‐-examples)
 * [Lab write-ups](/shellinvictus/GriffonAD/wiki/Lab-write‐ups)
+
+---
+
+> [!CAUTION]
+> GRIFFON IS FOR EDUCATIONAL OR RESEARCH PURPOSES ONLY. THE AUTHOR IS NOT
+> RESPONSIBLE FOR ANY ILLEGAL ACTIVITIES AND DAMAGES.
