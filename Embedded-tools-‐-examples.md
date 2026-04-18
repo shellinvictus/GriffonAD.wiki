@@ -110,7 +110,7 @@ Misc
 aesKrbKeyGen.py
 ---
 
-Generate the AES key (login parameters uniformization like impacket)
+Generate the AES key (login parameter uniformization like impacket)
 
 ```bash
 ./aesKrbKeyGen.py CORP.LOCAL/TRACY:Spring2025
