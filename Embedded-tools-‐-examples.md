@@ -208,6 +208,6 @@ options:
                         1.1: Windows Server 2003 or Windows XP or Windows 2000
   --start-at START_AT   Example: "2025-01-25T13:18:52" (time is UTC)
                         You can also set "--start-at immediate" for an immediate task
-  --filter NAME         Execute the task only for the target, add the $ at the end if it's a computer
+  --filter NAME         Execute the task only for the target (a user or a computer), add the $ at the end if it's a computer
   --filter-sid SID      Required only if filter is a user
 ```
